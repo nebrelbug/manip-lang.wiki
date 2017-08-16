@@ -1,0 +1,1 @@
+Any persons attempting to determine a useful use of this language shall be concatenated. Any persons attempting to place responsibility upon the creator/developer of this project as to the continued functionality/working of this project shall be split, reversed, and *then* concatenated. Be warned, nosrep.
